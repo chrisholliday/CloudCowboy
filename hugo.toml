@@ -1,0 +1,71 @@
+baseURL = "https://cloudcowboy.org/"
+languageCode = "en-us"
+title = "CloudCowboy"
+theme = "blowfish"
+defaultContentLanguage = "en"
+
+# Pagination
+[pagination]
+pagerSize = 10
+
+# Outputs
+[outputs]
+home = ["HTML", "JSON"]
+
+# Params for Blowfish theme
+[params]
+description = "Personal brand, notes, articles, and links"
+
+[params.author]
+name = "CloudCowboy"
+
+# Logo and branding
+logo = "logo.png"
+logoText = "CloudCowboy"
+logoTextFormat = "CloudCowboy"
+
+# Colors
+colorScheme = "blowfish"
+
+# Social links (optional)
+[[params.socialLinks]]
+icon = "github"
+url = "https://github.com"
+title = "GitHub"
+
+[[params.socialLinks]]
+icon = "youtube"
+url = "https://youtube.com"
+title = "YouTube"
+
+# Navigation menu
+[[menu.main]]
+name = "Articles"
+pageRef = "/articles"
+weight = 1
+
+[[menu.main]]
+name = "Notes"
+pageRef = "/notes"
+weight = 2
+
+[[menu.main]]
+name = "Links"
+pageRef = "/links"
+weight = 3
+
+[[menu.main]]
+name = "Gallery"
+pageRef = "/gallery"
+weight = 4
+
+[[menu.main]]
+name = "About"
+pageRef = "/about"
+weight = 5
+
+# Markdown configuration
+[markup]
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true

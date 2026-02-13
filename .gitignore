@@ -1,0 +1,22 @@
+# Hugo
+/public/
+/resources/_gen/
+*.exe
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
